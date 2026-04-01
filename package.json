@@ -1,0 +1,38 @@
+{
+  "name": "rulestack",
+  "version": "0.1.0",
+  "description": "AI governance rules for your codebase. The .rules/ standard for AI-assisted development.",
+  "author": "CozyDevKit <hello@cozydevkit.com>",
+  "license": "MIT",
+  "keywords": [
+    "ai",
+    "governance",
+    "rules",
+    "claude",
+    "copilot",
+    "cursor",
+    "code-quality",
+    "architecture",
+    "developer-tools",
+    "cli"
+  ],
+  "homepage": "https://cozydevkit.com/rulestack",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cozydevkit/rulestack"
+  },
+  "bin": {
+    "rulestack": "./bin/rulestack.js"
+  },
+  "files": [
+    "bin/",
+    "templates/",
+    "lib/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "type": "module"
+}

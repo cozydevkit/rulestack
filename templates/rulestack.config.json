@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "preset": "full",
+  "rules": {
+    "core": ["code-preservation", "ui-tokens", "responsive", "ai-communication"],
+    "roles": ["architect", "backend", "frontend", "security", "qa", "devops"],
+    "prompts": ["cosco-template", "audit-template", "build-phases"],
+    "quality": ["performance", "accessibility"]
+  },
+  "autoLoad": {
+    "always": ["core/*"],
+    "perRole": true
+  }
+}
